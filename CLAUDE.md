@@ -85,9 +85,9 @@ mise run test:isolation     # Isolation tests (race conditions)
 ## Architecture
 
 **Source files:**
-- `src/pg_stat_ch.cc` - Main entry point with `_PG_init()` and SQL functions
+- `src/pg_stat_ch.c` - Main entry point with `_PG_init()` and SQL functions
 - `include/pg_stat_ch/pg_stat_ch.h` - Public header with version macro and declarations
-- `sql/pg_stat_ch--0.1.sql` - SQL function definitions
+- `sql/pg_stat_ch--0.4.sql` - SQL function definitions
 
 **Build system:**
 - CMake with presets (default=debug, release, release-arm64)
